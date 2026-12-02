@@ -5,3 +5,4 @@ __pycache__/
 .ipynb_checkpoints/
 artifacts/
 *[Cc]ustomer_[Cc]hurn*.csv
+!cleaned_customer_churn.csv
